@@ -7,10 +7,11 @@ squeak() — печатает "*скрип*"
 
 class Door:
     def squeak(self):
-        print("*СКРИП*")
+        print("*скрип*")
+
     def open(self):
         self.squeak()
         print("Дверь открыта")
 
-d = Door()
-d.open()
+door = Door()
+door.open()

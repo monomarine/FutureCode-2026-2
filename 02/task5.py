@@ -6,22 +6,18 @@
 у каждой, чтобы показать, что методы
 работают независимо для каждого объекта.
 """
-from itertools import count
-
 
 class Button:
-    def __init__(self, count):
-        self.count = 0
+    def __init__(self, text):
+        self.text = text
+
     def click(self):
-        self.count += 1
-        print(f"кнопка нажата {self.count} раз")
+        print(f"нажата кнопка {self.text}")
 
-but1 = Button(0)
-but2 = Button(0)
+butt1 = Button("сохранить")
+butt2 = Button("выйти")
+butt3 = Button("открыть")
 
-for i in range(10):
-    but1.click()
-
-print()
-for i in range(3):
-    but2.click()
+butt1.click()
+butt2.click()
+butt3.click()

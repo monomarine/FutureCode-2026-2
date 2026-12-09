@@ -5,14 +5,19 @@ say_bye() — печатает: ""Пока!""
 Создайте несколько объектов этого класса и вызовите у каждого метод greet().
 """
 
+
 class Person:
-    def say_greet(self, name):
-        print(f"Привет! меня зовут {name}!")
+    def greet(self):
+        print('Привет!')
     def say_bye(self):
-        print("Пока!")
+        print('Пока!')
 
-persons = [Person(), Person(), Person()]
 
-persons[0].say_greet('Alice')
-persons[1].say_greet('Bob')
-persons[2].say_greet('Jim')
+persons = []
+for i in range(5):
+    p = Person()
+    persons.append(p)
+
+for p in persons:
+    p.greet()
+    p.say_bye()

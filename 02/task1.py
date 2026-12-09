@@ -8,5 +8,5 @@ class AlarmClock:
     def ring(self):
         print("Пора вставать!")
 
-alarm = AlarmClock()
-alarm.ring()
+alar = AlarmClock()
+alar.ring()
