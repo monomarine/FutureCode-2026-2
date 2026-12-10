@@ -18,3 +18,29 @@ Student  и вывести результат работы метода say_hi()
 На выходе программа должна вывести результат вызова метода
 say_hi()  у созданного объекта.
 """
+
+
+class Student:
+    def __init__(self, name, grade):
+        self.name = name
+        self.grade = grade
+
+    def say_hi(self):
+        print(f"Привет, я {self.name}, мой класс — {self.grade}")
+
+
+n = input()
+g = input()
+
+st = Student(n, g)
+st.say_hi()
+
+
+
+
+
+
+
+
+
+
