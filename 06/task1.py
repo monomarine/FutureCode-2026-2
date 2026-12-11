@@ -23,3 +23,29 @@ make_sound(self), который выводит строку "Животное �
 На выходе программа печатает результат вызова метода make_sound()
 для каждого созданного объекта в том же порядке, в котором они были введены.
 """
+
+
+class Animal:
+    def make_sound(self):
+        print("Животное издаёт звук")
+
+
+class Dog(Animal):
+    def make_sound(self):
+        print("Гав!")
+
+
+class Cat(Animal):
+    def make_sound(self):
+        print("Мяу!")
+
+
+n = int(input())
+for i in range(n):
+    command = input().split()
+    if command[0] == "dog":
+        d = Dog()
+        d.make_sound()
+    elif command[0] == "cat":
+        c = Cat()
+        c.make_sound()

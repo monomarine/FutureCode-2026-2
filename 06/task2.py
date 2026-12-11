@@ -22,3 +22,30 @@
 
 Выходные данные: Результат вызова метода work() на отдельной строке для каждого созданного объекта в порядке их ввода.
 """
+
+
+class Employee:
+    def work(self):
+        print("Сотрудник работает")
+
+
+class Developer(Employee):
+    def work(self):
+        print("Пишет код")
+
+
+class Manager(Employee):
+    def work(self):
+        print("Планирует задачи")
+
+
+n = int(input())
+for _ in range(n):
+    parts = input().split()
+    role = parts[0]
+    if role == "developer".lower():
+        d = Developer()
+        d.work()
+    elif role == "manager".lower():
+        m = Manager()
+        m.work()

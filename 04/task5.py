@@ -20,5 +20,6 @@ a = int(input())
 b = int(input())
 c = int(input())
 
-triangel = Triangle(a, b, c)
-triangel.is_valid()
+tr = Triangle(a, b, c)
+tr.is_valid()
+
