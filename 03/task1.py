@@ -15,10 +15,15 @@
 в одну строку через пробел.
 """
 
-marks = input().split() #считываем строку и делим по пробелам в список строк
-marks = list(map(int, marks)) # рпеобр список строк в список чисел
+marks = input().split()
+marks.sort()
 
-marks = sorted(marks)
-for i in marks:
-    print(i, end=' ')
+for mark in marks:
+    print(mark, end=' ')
+
+
+
+
+
+
 

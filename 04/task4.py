@@ -32,9 +32,9 @@ num_operations = int(input())
 b = BankAccount(owner_name, initial_balance)
 for i in range(num_operations):
     task = input().split()
-    if task[0] == "deposit":
+    if task[0] == "DEPOSIT":
         b.deposit(int(task[1]))
-    elif task[0] == "withdraw":
+    elif task[0] == "WITHDRAW":
         b.withdraw(int(task[1]))
 
 b.show_balance()

@@ -13,17 +13,25 @@ info()  возвращает строку строго следующего фо
 На выходе программа должна напечатать в консоль результат вызова метода
 info() у созданного объекта.
 """
+
 class Book:
     def __init__(self, tit, aut):
-        self.title = tit
+        self.title = tit,
         self.author = aut
 
     def info(self):
         print(f"Книга: {self.title}, Автор: {self.author}")
 
-book_data = input().split(', ')
-book = Book(book_data[0], book_data[1])
+
+data = input().split(', ')
+book = Book(data[0], data[1])
 book.info()
+
+
+
+
+
+
 
 
 
